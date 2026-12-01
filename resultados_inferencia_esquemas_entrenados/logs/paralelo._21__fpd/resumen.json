@@ -1,0 +1,50 @@
+{
+  "qwen-coder": {
+    "partitions": {
+      "SPIDER/validation": {
+        "path": "/home/eguards/text-to-sql/datos-to-server-use/resultados_inferencia_esquemas_entrenados/qwen-coder/spider_validation_4bb085864569ce29",
+        "statuses": {
+          "generated": 1034
+        }
+      },
+      "BIRD/validation": {
+        "path": "/home/eguards/text-to-sql/datos-to-server-use/resultados_inferencia_esquemas_entrenados/qwen-coder/bird_validation_8fad803170de3c3e",
+        "statuses": {
+          "generated": 1534
+        }
+      }
+    }
+  },
+  "qwen-instruct": {
+    "partitions": {
+      "SPIDER/validation": {
+        "path": "/home/eguards/text-to-sql/datos-to-server-use/resultados_inferencia_esquemas_entrenados/qwen-instruct/spider_validation_d24ccd1a14518171",
+        "statuses": {
+          "generated": 1034
+        }
+      },
+      "BIRD/validation": {
+        "path": "/home/eguards/text-to-sql/datos-to-server-use/resultados_inferencia_esquemas_entrenados/qwen-instruct/bird_validation_2191e7b45651b2b8",
+        "statuses": {
+          "generated": 1534
+        }
+      }
+    }
+  },
+  "aya-expanse": {
+    "partitions": {
+      "SPIDER/validation": {
+        "path": "/home/eguards/text-to-sql/datos-to-server-use/resultados_inferencia_esquemas_entrenados/aya-expanse/spider_validation_172a6b24ed3db47c",
+        "statuses": {
+          "generated": 1034
+        }
+      },
+      "BIRD/validation": {
+        "path": "/home/eguards/text-to-sql/datos-to-server-use/resultados_inferencia_esquemas_entrenados/aya-expanse/bird_validation_1ffc626c66664899",
+        "statuses": {
+          "generated": 1534
+        }
+      }
+    }
+  }
+}
